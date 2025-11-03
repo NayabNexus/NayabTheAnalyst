@@ -23,7 +23,7 @@ Welcome to my GitHub! I’m a passionate data enthusiast, learning and growing i
 - Any innovative and impactful data-related ventures
 
 ## 📫 How to reach me:
-- Email: [nayab.awan@gmail.com](mailto:nayab.awan@gmail.com)
+- Email: [nayab.elaahi@gmail.com](mailto:nayab.elaahi@gmail.com)
 - LinkedIn: [Nayab Awan](https://www.linkedin.com/in/nayabelahi)
 - Instagram: [@Excelyte](https://www.instagram.com/excelyte)
 
