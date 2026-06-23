@@ -25,7 +25,6 @@ Welcome to my GitHub! I’m a passionate data enthusiast, learning and growing i
 ## 📫 How to reach me:
 - Email: [nayab.elaahi@gmail.com](mailto:nayab.elaahi@gmail.com)
 - LinkedIn: [Nayab Awan](https://www.linkedin.com/in/nayabelahi)
-- Instagram: [@Excelyte](https://www.instagram.com/excelyte)
 
 ## 😄 Pronouns:
 - She/Her
