@@ -1,4 +1,4 @@
-# 👋 Hi, I’m @NayabTheAnalyst
+# 👋 Hi, I’m @NayabTheNexus
 
 Welcome to my GitHub! I’m a passionate data enthusiast, learning and growing in the world of data analytics, reporting automation, and visualization.
 
